@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "refery-jobs": {
+      "type": "http",
+      "url": "https://refery.io/mcp"
+    }
+  }
+}

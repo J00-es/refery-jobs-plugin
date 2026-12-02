@@ -1,0 +1,15 @@
+{
+  "name": "refery",
+  "description": "Refery plugins for Claude: find open startup and tech roles that fit your CV.",
+  "owner": {
+    "name": "Refery",
+    "email": "hello@refery.io"
+  },
+  "plugins": [
+    {
+      "name": "refery-jobs",
+      "source": "./",
+      "description": "Find open startup and tech roles that fit your CV, with the link to apply."
+    }
+  ]
+}

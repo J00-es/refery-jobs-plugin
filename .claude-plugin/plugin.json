@@ -1,0 +1,25 @@
+{
+  "name": "refery-jobs",
+  "version": "1.0.0",
+  "description": "Find open startup and tech roles that fit your CV. Share your CV in the chat; Claude picks the titles you could do, searches open roles read from company careers pages, and gives you the best fits with why and the link to apply.",
+  "author": {
+    "name": "Refery",
+    "email": "hello@refery.io",
+    "url": "https://refery.io"
+  },
+  "homepage": "https://refery.io/mcp",
+  "repository": "https://github.com/J00-es/refery-jobs-plugin",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "job search",
+    "careers",
+    "startups",
+    "hiring",
+    "cv",
+    "resume",
+    "hr"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://refery.io/privacy"
+}
