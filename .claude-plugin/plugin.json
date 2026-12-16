@@ -1,6 +1,6 @@
 {
   "name": "refery-jobs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find open startup and tech roles that fit your CV. Share your CV in the chat; Claude picks the titles you could do, searches open roles read from company careers pages, and gives you the best fits with why and the link to apply.",
   "author": {
     "name": "Refery",
